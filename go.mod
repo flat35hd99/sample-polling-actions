@@ -1,6 +1,6 @@
 module github.com/flat35hd99/sample-polling-actions
 
-go 1.24.4
+go 1.25.0
 
 require (
 	github.com/mark3labs/mcp-go v0.34.0
@@ -17,5 +17,5 @@ require (
 	github.com/spf13/pflag v1.0.6 // indirect
 	github.com/thoas/go-funk v0.9.3 // indirect
 	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
-	golang.org/x/text v0.3.8 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
